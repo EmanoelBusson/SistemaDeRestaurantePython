@@ -55,6 +55,16 @@ restaurante-poo-python/
 python app.py
 ```
 
+As avaliações usam uma escala de **0 a 5**. O exemplo registra 5, 4 e 2, com média de 3,7. Notas fora da escala são descartadas.
+
+### Testes automatizados
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Os testes verificam média, escala, ausência de avaliações e alternância de estado.
+
 ## 🎯 Objetivo
 
 Consolidar meus conhecimentos em Python e Programação Orientada a Objetos, desenvolvendo uma base para projetos mais estruturados.
