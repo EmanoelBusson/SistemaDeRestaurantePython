@@ -76,3 +76,13 @@ Consolidar meus conhecimentos em Python e Programação Orientada a Objetos, des
 Projeto desenvolvido como parte dos estudos de Python na Alura.
 
 [GitHub](https://github.com/EmanoelBusson)
+
+## Exportação de indicadores para análise
+
+O módulo `indicadores.py` exporta um CSV com nome, categoria, estado, quantidade e média de avaliações; não exporta nomes de clientes. Médias ausentes permanecem vazias. Exemplo com dados demonstrativos:
+
+```bash
+python -c "import app; from indicadores import exportar_indicadores; exportar_indicadores('indicadores.csv')"
+```
+
+Importe o CSV no Excel ou Power BI para explorar os agregados. Trata-se de um exercício de estudo em memória, não de um sistema de produção.

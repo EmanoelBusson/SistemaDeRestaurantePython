@@ -1,3 +1,5 @@
+from math import isfinite
+from numbers import Real
 from modelos.avaliacao import Avaliacao
 
 class Restaurante:
@@ -27,7 +29,7 @@ class Restaurante:
         self._ativo = not self._ativo
 
     def receber_avaliacao(self, cliente, nota):
-        if 0 <= nota <= 5:
+        if isinstance(nota, Real) and not isinstance(nota, bool) and isfinite(nota) and 0 <= nota <= 5:
             avaliacao = Avaliacao(cliente, nota)
             self._avaliacao.append(avaliacao)
 

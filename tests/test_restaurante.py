@@ -19,6 +19,11 @@ class RestauranteTests(unittest.TestCase):
             self.restaurante.receber_avaliacao("cliente", nota)
         self.assertEqual(self.restaurante.media_avaliacoes, "-")
 
+    def test_entradas_invalidas(self):
+        for nota in (None, "5", True, float("nan"), float("inf")):
+            self.restaurante.receber_avaliacao("cliente", nota)
+        self.assertEqual(self.restaurante.media_avaliacoes, "-")
+
     def test_status(self):
         estado = self.restaurante.ativo
         self.restaurante.alternar_estado()
